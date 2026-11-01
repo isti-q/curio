@@ -3118,5 +3118,485 @@
     "text": "A 'superflare' could potentially wipe out Earth's electronics.",
     "detail": "Stars like our Sun can experience explosive events called superflares, releasing vast amounts of energy. If such a superflare were to hit Earth, it could cause massive disruptions to electronic systems and power grids worldwide.",
     "searchKeywords": "superflare stars Earth electronics risk"
+  },
+  {
+    "id": "the-greenland-shark-can-3",
+    "date": "2027-07-01",
+    "category": "naturalScience",
+    "text": "The Greenland shark can live for over 400 years, making it the longest-living vertebrate.",
+    "detail": "These sharks are found in the cold waters of the North Atlantic and Arctic Oceans. Their slow growth rate and low metabolism, due to the cold environment, contribute to their extraordinary lifespan. Radiocarbon dating of eye lenses has revealed their impressive longevity.",
+    "searchKeywords": "Greenland shark lifespan vertebrate longevity"
+  },
+  {
+    "id": "michelangelo-s-david-was",
+    "date": "2027-07-02",
+    "category": "famousLives",
+    "text": "Michelangelo's David was carved from a single block of marble that had been abandoned for over 25 years.",
+    "detail": "The marble block used for David was considered flawed and was left untouched in the courtyard of a workshop in Florence. Michelangelo saw the potential in this discarded piece and, in 1501, began sculpting what would become one of the most famous statues in history.",
+    "searchKeywords": "Michelangelo David marble block abandoned"
+  },
+  {
+    "id": "the-original-manuscript-of-3",
+    "date": "2027-07-03",
+    "category": "literature",
+    "text": "The original manuscript of 'Treasure Island' was almost lost in a fire during its printing process.",
+    "detail": "Robert Louis Stevenson's classic adventure novel narrowly escaped disaster when the printer's shop caught fire. A hasty effort saved the pages from destruction, preserving a literary treasure that has thrilled generations of readers.",
+    "searchKeywords": "Treasure Island manuscript fire Stevenson"
+  },
+  {
+    "id": "the-casimir-effect-demonstrates-3",
+    "date": "2027-07-04",
+    "category": "physics",
+    "text": "The Casimir effect demonstrates that a vacuum can produce a measurable force between two plates.",
+    "detail": "This quantum phenomenon occurs due to fluctuations in the vacuum energy between closely placed metal plates. It reveals the strange reality of quantum mechanics, where even 'empty' space is teeming with activity and potential energy.",
+    "searchKeywords": "Casimir effect vacuum quantum force"
+  },
+  {
+    "id": "a-magic-square-in",
+    "date": "2027-07-05",
+    "category": "math",
+    "text": "A magic square in which every row, column, and diagonal sums to the same number was used as a spell in ancient China.",
+    "detail": "These squares, known as 'Lo Shu Squares,' were believed to possess mystical properties and were used in feng shui to bring balance and harmony. The traditional square has a constant sum of 15 in a 3x3 grid.",
+    "searchKeywords": "magic square Lo Shu ancient China"
+  },
+  {
+    "id": "the-bo-tes-void",
+    "date": "2027-07-06",
+    "category": "astronomy",
+    "text": "The Boötes Void is a massive, empty region of space spanning approximately 330 million light-years.",
+    "detail": "Discovered in 1981, this void is one of the largest known structures in the universe, with very few galaxies within it compared to other regions. Its existence challenges our understanding of cosmic structure formation.",
+    "searchKeywords": "Boötes Void space empty region"
+  },
+  {
+    "id": "some-species-of-ants",
+    "date": "2027-07-07",
+    "category": "naturalScience",
+    "text": "Some species of ants are capable of farming fungus as a food source within their colonies.",
+    "detail": "These ants, called fungus-growing ants, cultivate and maintain fungal gardens within their nests. The ants feed the fungus with leaves and other organic material, and in return, they consume the fungus as their primary food source.",
+    "searchKeywords": "ants fungus farming colony"
+  },
+  {
+    "id": "mozart-composed-more-than-2",
+    "date": "2027-07-08",
+    "category": "famousLives",
+    "text": "Mozart composed more than 600 works despite living only to the age of 35.",
+    "detail": "Wolfgang Amadeus Mozart was a prolific composer whose works spanned various genres including symphonies, operas, and chamber music. His extraordinary output and musical genius have left a lasting legacy in the world of classical music.",
+    "searchKeywords": "Mozart compositions works prolific"
+  },
+  {
+    "id": "the-first-known-novelist",
+    "date": "2027-07-09",
+    "category": "literature",
+    "text": "The first known novelist in history is a Japanese woman named Murasaki Shikibu.",
+    "detail": "She authored 'The Tale of Genji,' considered the world’s first full-length novel, during the early 11th century. The narrative explores the life and loves of Hikaru Genji, offering insights into Heian-era court life.",
+    "searchKeywords": "Murasaki Shikibu Tale of Genji novel"
+  },
+  {
+    "id": "the-pauli-effect-is",
+    "date": "2027-07-10",
+    "category": "physics",
+    "text": "The Pauli effect is a humorous term in physics for equipment failure caused by the presence of certain individuals.",
+    "detail": "Named after physicist Wolfgang Pauli, the effect is a tongue-in-cheek reference to his reputation for inadvertently causing lab equipment to malfunction simply by being nearby. It highlights the blend of superstition and humor that often accompanies scientific work.",
+    "searchKeywords": "Pauli effect physics equipment failure"
+  },
+  {
+    "id": "the-number-142-857",
+    "date": "2027-07-11",
+    "category": "math",
+    "text": "The number 142,857 is a cyclic number that remains intact when multiplied by 1 through 6.",
+    "detail": "When you multiply 142,857 by 1, 2, 3, 4, 5, or 6, the result is a permutation of the digits in the original number. This remarkable property makes it a fascinating example of a cyclic number in mathematics.",
+    "searchKeywords": "cyclic number 142857 math"
+  },
+  {
+    "id": "on-venus-a-single",
+    "date": "2027-07-12",
+    "category": "astronomy",
+    "text": "On Venus, a single day is longer than a year due to its slow rotation.",
+    "detail": "A day on Venus, which is one full rotation on its axis, takes about 243 Earth days. In contrast, a year on Venus, defined by its orbit around the Sun, lasts approximately 225 Earth days. This means that a day on Venus is longer than its year.",
+    "searchKeywords": "Venus day year rotation"
+  },
+  {
+    "id": "the-mimic-octopus-can",
+    "date": "2027-07-13",
+    "category": "naturalScience",
+    "text": "The mimic octopus can impersonate other marine animals to avoid predators.",
+    "detail": "The mimic octopus can change its shape, color, and behavior to look like other sea creatures, such as lionfish, flatfish, and sea snakes. This incredible form of camouflage helps it avoid predators in the wild.",
+    "searchKeywords": "mimic octopus camouflage marine"
+  },
+  {
+    "id": "albert-einstein-was-offered-2",
+    "date": "2027-07-14",
+    "category": "famousLives",
+    "text": "Albert Einstein was offered the presidency of Israel in 1952 but declined.",
+    "detail": "After the first president of Israel, Chaim Weizmann, passed away in 1952, Albert Einstein was approached to become the country's leader. Despite being deeply moved by the offer, Einstein declined because he felt he lacked the necessary experience and skills.",
+    "searchKeywords": "Albert Einstein Israel presidency"
+  },
+  {
+    "id": "the-first-draft-of-3",
+    "date": "2027-07-15",
+    "category": "literature",
+    "text": "The first draft of Treasure Island was nearly destroyed in a fire.",
+    "detail": "Robert Louis Stevenson's classic novel Treasure Island was almost lost when a fire broke out in his home. Fortunately, the manuscript was saved, allowing the world to enjoy this iconic tale of adventure and piracy.",
+    "searchKeywords": "Treasure Island manuscript fire"
+  },
+  {
+    "id": "quantum-entanglement-allows-particles-2",
+    "date": "2027-07-16",
+    "category": "physics",
+    "text": "Quantum entanglement allows particles to be linked over vast distances.",
+    "detail": "In quantum entanglement, the state of one particle instantly influences the state of another, regardless of the distance separating them. This phenomenon challenges classical notions of locality and has implications for quantum computing and communication.",
+    "searchKeywords": "quantum entanglement particles distance"
+  },
+  {
+    "id": "euler-s-number-e",
+    "date": "2027-07-17",
+    "category": "math",
+    "text": "Euler's number 'e' is one of the most important irrational numbers in mathematics.",
+    "detail": "Represented by the letter 'e,' Euler's number is approximately 2.71828 and arises naturally in various mathematical contexts, such as compound interest, calculus, and complex analysis. Its unique properties make it a cornerstone of mathematical theory.",
+    "searchKeywords": "Euler's number e mathematics"
+  },
+  {
+    "id": "the-boomerang-nebula-is-5",
+    "date": "2027-07-18",
+    "category": "astronomy",
+    "text": "The Boomerang Nebula is the coldest known place in the universe.",
+    "detail": "Located about 5,000 light-years away, the Boomerang Nebula has a temperature of about -458 degrees Fahrenheit, colder than the background temperature of the universe. This extreme cold is caused by rapidly expanding gas from a dying star.",
+    "searchKeywords": "Boomerang Nebula coldest universe"
+  },
+  {
+    "id": "an-ant-species-can",
+    "date": "2027-07-19",
+    "category": "naturalScience",
+    "text": "An ant species can build rafts to survive floods.",
+    "detail": "During a flood, fire ants link their bodies together to form a waterproof raft, ensuring the survival of the colony. This cooperative behavior allows them to float until they reach dry land, showcasing their remarkable adaptability.",
+    "searchKeywords": "fire ants raft survival flood"
+  },
+  {
+    "id": "leonardo-da-vinci-was-2",
+    "date": "2027-07-20",
+    "category": "famousLives",
+    "text": "Leonardo da Vinci was ambidextrous and could write with both hands simultaneously.",
+    "detail": "Known for his extraordinary talents in art and science, Leonardo da Vinci was able to write with both hands, often mirroring his writing. This ability contributed to his reputation as a genius and polymath of the Renaissance era.",
+    "searchKeywords": "Leonardo da Vinci ambidextrous"
+  },
+  {
+    "id": "homer-s-epic-poems",
+    "date": "2027-07-21",
+    "category": "literature",
+    "text": "Homer's epic poems, the Iliad and the Odyssey, were originally transmitted orally for centuries before being written down.",
+    "detail": "These ancient Greek poems were composed around the 8th century BC and were part of a rich oral tradition. They were finally transcribed into text, preserving their stories for future generations and becoming cornerstones of Western literature.",
+    "searchKeywords": "Homer Iliad Odyssey oral tradition"
+  },
+  {
+    "id": "the-phenomenon-of-quantum-2",
+    "date": "2027-07-22",
+    "category": "physics",
+    "text": "The phenomenon of quantum tunneling allows particles to pass through energy barriers that seem insurmountable.",
+    "detail": "Quantum tunneling is a fundamental principle of quantum mechanics, enabling particles to move through a barrier without having the energy to overcome it. This plays a crucial role in nuclear fusion, as it allows particles to fuse in stars.",
+    "searchKeywords": "quantum tunneling particles barriers"
+  },
+  {
+    "id": "euler-s-polyhedron-formula",
+    "date": "2027-07-23",
+    "category": "math",
+    "text": "Euler's polyhedron formula, V - E + F = 2, applies to any convex polyhedron.",
+    "detail": "This formula, discovered by mathematician Leonhard Euler, relates the number of vertices (V), edges (E), and faces (F) of a convex polyhedron. It is a fundamental result in topology and is used to classify objects in geometry.",
+    "searchKeywords": "Euler polyhedron formula geometry"
+  },
+  {
+    "id": "venus-has-a-surface",
+    "date": "2027-07-24",
+    "category": "astronomy",
+    "text": "Venus has a surface temperature hot enough to melt lead due to its thick atmosphere of carbon dioxide.",
+    "detail": "With an average surface temperature of about 465°C (869°F), Venus is the hottest planet in our solar system. Its dense atmosphere, composed mostly of carbon dioxide, traps heat in a runaway greenhouse effect.",
+    "searchKeywords": "Venus surface temperature atmosphere"
+  },
+  {
+    "id": "the-wombat-s-cube",
+    "date": "2027-07-25",
+    "category": "naturalScience",
+    "text": "The wombat's cube-shaped poop helps it mark its territory without it rolling away.",
+    "detail": "Wombats, native to Australia, produce cube-shaped feces due to their unique intestines, which squeeze the poop into cubes. This adaptation prevents the feces from rolling away, helping wombats mark their territory effectively.",
+    "searchKeywords": "wombat cube poop territory"
+  },
+  {
+    "id": "napoleon-bonaparte-wrote-a",
+    "date": "2027-07-26",
+    "category": "famousLives",
+    "text": "Napoleon Bonaparte wrote a romantic novel titled 'Clisson et Eugénie' in his youth.",
+    "detail": "Before becoming a celebrated military leader, Napoleon penned a short romantic novella inspired by his own experiences. The story explores themes of love, loss, and ambition, reflecting Napoleon's sentimental side.",
+    "searchKeywords": "Napoleon Bonaparte novel Clisson"
+  },
+  {
+    "id": "george-orwell-originally-considered",
+    "date": "2027-07-27",
+    "category": "literature",
+    "text": "George Orwell originally considered the title 'The Last Man in Europe' for his novel 1984.",
+    "detail": "Eric Arthur Blair, known by his pen name George Orwell, contemplated different titles for his dystopian novel. Ultimately, he chose 1984, reflecting the bleak future he envisioned and ensuring a more marketable title.",
+    "searchKeywords": "George Orwell 1984 title"
+  },
+  {
+    "id": "superconductors-can-conduct-electricity",
+    "date": "2027-07-28",
+    "category": "physics",
+    "text": "Superconductors can conduct electricity without resistance when cooled below a certain temperature.",
+    "detail": "Superconductivity is a phenomenon observed in certain materials that exhibit zero electrical resistance and expulsion of magnetic fields below a critical temperature. This property has potential applications in energy-efficient power grids and magnetic levitation.",
+    "searchKeywords": "superconductors electricity resistance"
+  },
+  {
+    "id": "the-golden-ratio-approximately",
+    "date": "2027-07-29",
+    "category": "math",
+    "text": "The golden ratio, approximately 1.618, appears in various aspects of art, architecture, and nature.",
+    "detail": "Known as phi, the golden ratio is an irrational number that has fascinated mathematicians and artists alike. It is often seen in the proportions of the Parthenon, Leonardo da Vinci's art, and the spirals of shells and galaxies.",
+    "searchKeywords": "golden ratio art architecture"
+  },
+  {
+    "id": "the-kuiper-belt-home",
+    "date": "2027-07-30",
+    "category": "astronomy",
+    "text": "The Kuiper Belt, home to dwarf planets like Pluto, extends beyond Neptune's orbit.",
+    "detail": "This region of the solar system is similar to the asteroid belt but far larger, containing icy bodies and remnants from the solar system's formation. It's named after astronomer Gerard Kuiper and plays a key role in studying planetary formation.",
+    "searchKeywords": "Kuiper Belt Pluto Neptune"
+  },
+  {
+    "id": "sloths-can-hold-their",
+    "date": "2027-07-31",
+    "category": "naturalScience",
+    "text": "Sloths can hold their breath longer than dolphins.",
+    "detail": "Sloths can slow their heart rates to a third of their normal pace, allowing them to hold their breath underwater for up to 40 minutes, outlasting dolphins who typically hold their breath for about 10 minutes.",
+    "searchKeywords": "sloths breath water dolphins"
+  },
+  {
+    "id": "babe-ruth-once-saved",
+    "date": "2027-08-01",
+    "category": "famousLives",
+    "text": "Babe Ruth once saved a boy's life with a home run.",
+    "detail": "In 1926, a young boy named Johnny Sylvester was promised by Babe Ruth that he would hit a home run for him during the World Series, and Ruth delivered, famously boosting the boy’s spirits and recovery.",
+    "searchKeywords": "Babe Ruth home run boy saved"
+  },
+  {
+    "id": "ernest-hemingway-survived-two-2",
+    "date": "2027-08-02",
+    "category": "literature",
+    "text": "Ernest Hemingway survived two plane crashes in two days.",
+    "detail": "In 1954, Hemingway was involved in two consecutive plane crashes in Africa, sustaining injuries but managing to survive, even famously using a makeshift paper 'press release' to announce his survival.",
+    "searchKeywords": "Ernest Hemingway plane crashes survival"
+  },
+  {
+    "id": "water-can-exist-in",
+    "date": "2027-08-03",
+    "category": "physics",
+    "text": "Water can exist in all three states at once at the triple point.",
+    "detail": "The triple point of water is a specific high-pressure condition where water can coexist in its solid, liquid, and gaseous states at an equilibrium, occurring at precisely 0.01 degrees Celsius and 611.657 pascals.",
+    "searchKeywords": "water triple point states physics"
+  },
+  {
+    "id": "the-number-6174-always-2",
+    "date": "2027-08-04",
+    "category": "math",
+    "text": "The number 6174 always returns to itself through a unique process.",
+    "detail": "Known as Kaprekar's constant, the process involves taking any four-digit number, rearranging them to form the largest and smallest numbers possible, subtracting them, and repeating the process; it consistently reaches 6174 in at most seven iterations.",
+    "searchKeywords": "6174 Kaprekar constant math"
+  },
+  {
+    "id": "venus-s-atmosphere-is",
+    "date": "2027-08-05",
+    "category": "astronomy",
+    "text": "Venus's atmosphere is so dense it crushes spacecraft.",
+    "detail": "The Soviet Venera probes revealed Venus's atmosphere has a pressure 92 times greater than Earth's, which is equivalent to being 900 meters underwater, a factor that has crushed several probes attempting to reach its surface.",
+    "searchKeywords": "Venus atmosphere pressure spacecraft"
+  },
+  {
+    "id": "the-greenland-shark-can-4",
+    "date": "2027-08-06",
+    "category": "naturalScience",
+    "text": "The Greenland shark can live over 400 years.",
+    "detail": "Greenland sharks are known to have the longest lifespan of any vertebrate, with some individuals estimated to be over 400 years old, mainly due to their slow growth rate and low metabolism in cold waters.",
+    "searchKeywords": "Greenland shark lifespan longevity"
+  },
+  {
+    "id": "thomas-edison-held-over-2",
+    "date": "2027-08-07",
+    "category": "famousLives",
+    "text": "Thomas Edison held over 1,000 patents in his lifetime.",
+    "detail": "Edison, one of the most prolific inventors in history, accumulated 1,093 patents across various fields, including the phonograph, the electric light bulb, and the motion picture camera, significantly impacting modern technology.",
+    "searchKeywords": "Thomas Edison patents inventions"
+  },
+  {
+    "id": "aldous-huxley-and-c",
+    "date": "2027-08-08",
+    "category": "literature",
+    "text": "Aldous Huxley and C.S. Lewis died on the same day as JFK.",
+    "detail": "On November 22, 1963, while the world was focused on the assassination of President John F. Kennedy, both Aldous Huxley, known for 'Brave New World,' and C.S. Lewis, famous for 'The Chronicles of Narnia,' passed away.",
+    "searchKeywords": "Aldous Huxley CS Lewis JFK death"
+  },
+  {
+    "id": "the-casimir-effect-demonstrates-4",
+    "date": "2027-08-09",
+    "category": "physics",
+    "text": "The Casimir effect demonstrates quantum forces between uncharged surfaces.",
+    "detail": "The Casimir effect occurs when two uncharged conductive plates are placed very close together in a vacuum, and a force arises between them due to quantum vacuum fluctuations, a remarkable consequence of quantum field theory.",
+    "searchKeywords": "Casimir effect quantum forces physics"
+  },
+  {
+    "id": "the-number-142857-is-3",
+    "date": "2027-08-10",
+    "category": "math",
+    "text": "The number 142857 is a cyclic number that reveals a fascinating pattern when multiplied by any digit from 1 to 6.",
+    "detail": "A cyclic number is a number in which cyclic permutations of the digits are successive multiples of the number. For example, 142857 multiplied by 2 gives 285714, which is a rotation of the original number.",
+    "searchKeywords": "cyclic number 142857 math pattern"
+  },
+  {
+    "id": "the-largest-volcano-in-3",
+    "date": "2027-08-11",
+    "category": "astronomy",
+    "text": "The largest volcano in our solar system, Olympus Mons on Mars, is approximately 13.6 miles high.",
+    "detail": "Olympus Mons stands nearly three times as tall as Mount Everest, making it the tallest planetary mountain. Its size is due to the lack of tectonic plate movement on Mars, which allows the volcano to grow much larger than those on Earth.",
+    "searchKeywords": "Olympus Mons Mars volcano height"
+  },
+  {
+    "id": "some-species-of-bamboo-2",
+    "date": "2027-08-12",
+    "category": "naturalScience",
+    "text": "Some species of bamboo can grow up to 35 inches in a single day.",
+    "detail": "Bamboo is one of the fastest-growing plants in the world due to its unique rhizome-dependent system. This rapid growth makes bamboo an excellent renewable resource for various products.",
+    "searchKeywords": "bamboo growth speed plant"
+  },
+  {
+    "id": "napoleon-bonaparte-was-once-3",
+    "date": "2027-08-13",
+    "category": "famousLives",
+    "text": "Napoleon Bonaparte was once attacked by a horde of rabbits during a hunting expedition.",
+    "detail": "Napoleon organized a rabbit hunt for himself and his men, but the hunt turned comical when the rabbits, instead of fleeing, charged toward him. It turned out that the gamekeeper had domesticated the rabbits, which mistook Napoleon for their feeder.",
+    "searchKeywords": "Napoleon Bonaparte rabbit attack hunt"
+  },
+  {
+    "id": "the-original-title-for",
+    "date": "2027-08-14",
+    "category": "literature",
+    "text": "The original title for 'Pride and Prejudice' was 'First Impressions.'",
+    "detail": "Jane Austen initially penned the novel under the working title 'First Impressions.' However, the manuscript was never published under that name and was later revised and published as 'Pride and Prejudice' in 1813.",
+    "searchKeywords": "Pride and Prejudice original title Austen"
+  },
+  {
+    "id": "the-speed-of-light-2",
+    "date": "2027-08-15",
+    "category": "physics",
+    "text": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+    "detail": "This speed is a fundamental constant in physics, representing the maximum speed at which all energy, matter, and information in the universe can travel. It plays a crucial role in Einstein's theory of relativity.",
+    "searchKeywords": "speed of light vacuum physics"
+  },
+  {
+    "id": "the-number-2520-is-6",
+    "date": "2027-08-16",
+    "category": "math",
+    "text": "The number 2520 is the smallest number that can be evenly divided by all numbers from 1 to 10.",
+    "detail": "2520 is the least common multiple of the numbers 1 through 10. This means it is the smallest number that each of these integers can divide without leaving a remainder, showcasing a neat property of factorization.",
+    "searchKeywords": "2520 number divisible math"
+  },
+  {
+    "id": "mars-sunsets-are-blue-2",
+    "date": "2027-08-17",
+    "category": "astronomy",
+    "text": "Mars sunsets are blue due to the way its atmosphere scatters sunlight.",
+    "detail": "Unlike Earth, where sunsets are red due to Rayleigh scattering, the Martian atmosphere contains fine dust particles that scatter sunlight such that the blue wavelengths prevail during sunset.",
+    "searchKeywords": "Mars sunset color blue atmosphere"
+  },
+  {
+    "id": "the-mantis-shrimp-has-2",
+    "date": "2027-08-18",
+    "category": "naturalScience",
+    "text": "The mantis shrimp has the most complex vision system known in the animal kingdom.",
+    "detail": "Mantis shrimps possess up to 16 different types of photoreceptors compared to humans' three, allowing them to see polarized light and a vast spectrum of colors, including ultraviolet.",
+    "searchKeywords": "mantis shrimp vision photoreceptors"
+  },
+  {
+    "id": "cleopatra-could-speak-at",
+    "date": "2027-08-19",
+    "category": "famousLives",
+    "text": "Cleopatra could speak at least nine languages and was known for her linguistic prowess.",
+    "detail": "As the last active ruler of the Ptolemaic Kingdom of Egypt, Cleopatra was not only intelligent and politically astute but also highly educated. Her linguistic abilities allowed her to communicate diplomatically without interpreters.",
+    "searchKeywords": "Cleopatra languages Ptolemaic Egypt"
+  },
+  {
+    "id": "the-word-robot-was-3",
+    "date": "2027-08-20",
+    "category": "literature",
+    "text": "The word 'robot' was first used in a 1920 play.",
+    "detail": "Czech writer Karel Čapek introduced the term 'robot' in his play 'R.U.R.' or 'Rossum's Universal Robots.' The word comes from 'robota,' meaning forced labor or drudgery in Czech.",
+    "searchKeywords": "robot origin Karel Capek play"
+  },
+  {
+    "id": "in-2022-physicists-discovered",
+    "date": "2027-08-21",
+    "category": "physics",
+    "text": "In 2022, physicists discovered that light can bend iron.",
+    "detail": "Experiments showed that intense light pulses can alter the magnetic properties of iron, a phenomenon that may lead to advances in magnetic data storage technologies.",
+    "searchKeywords": "light bend iron magnetism physics"
+  },
+  {
+    "id": "the-number-2520-is-7",
+    "date": "2027-08-22",
+    "category": "math",
+    "text": "The number 2520 is the smallest number divisible by all integers from 1 to 10.",
+    "detail": "This number is known as a highly composite number, meaning it has more divisors than any smaller positive integer. It is significant in number theory and has applications in least common multiple problems.",
+    "searchKeywords": "2520 least common multiple divisible"
+  },
+  {
+    "id": "the-bo-tes-void-2",
+    "date": "2027-08-23",
+    "category": "astronomy",
+    "text": "The Boötes Void is a massive empty region of space.",
+    "detail": "Located in the constellation Boötes, this void spans about 330 million light-years across and contains far fewer galaxies than expected, making it one of the largest known voids in the universe.",
+    "searchKeywords": "Boötes Void space empty"
+  },
+  {
+    "id": "the-mimic-octopus-can-2",
+    "date": "2027-08-24",
+    "category": "naturalScience",
+    "text": "The mimic octopus can impersonate up to 15 different marine species.",
+    "detail": "Discovered in Indonesia, this intelligent octopus changes its color, shape, and behavior to imitate other sea creatures like lionfish, flatfish, and sea snakes, effectively avoiding predators.",
+    "searchKeywords": "mimic octopus camouflage species"
+  },
+  {
+    "id": "napoleon-bonaparte-once-wrote",
+    "date": "2027-08-25",
+    "category": "famousLives",
+    "text": "Napoleon Bonaparte once wrote a romantic novel.",
+    "detail": "Before becoming a military leader, Napoleon penned a novella titled 'Clisson et Eugénie.' The story is an autobiographical account of a soldier's love and ends in tragedy, mirroring Napoleon's own life experiences.",
+    "searchKeywords": "Napoleon Bonaparte novel Clisson"
+  },
+  {
+    "id": "homer-s-epic-poems-2",
+    "date": "2027-08-26",
+    "category": "literature",
+    "text": "Homer's epic poems were likely passed down orally for centuries.",
+    "detail": "The Iliad and the Odyssey, attributed to the ancient Greek poet Homer, are considered to be composed around the 8th century BCE, but they were part of a long oral tradition before being written down.",
+    "searchKeywords": "Homer Iliad Odyssey oral tradition"
+  },
+  {
+    "id": "physicists-have-observed-the",
+    "date": "2027-08-27",
+    "category": "physics",
+    "text": "Physicists have observed the Casimir effect, a quantum force from empty space.",
+    "detail": "The Casimir effect is a physical force arising from the quantum vacuum fluctuations between two closely placed metal plates. It has implications for nanotechnology and quantum field theory.",
+    "searchKeywords": "Casimir effect quantum vacuum"
+  },
+  {
+    "id": "magic-squares-have-fascinated",
+    "date": "2027-08-28",
+    "category": "math",
+    "text": "Magic squares have fascinated mathematicians for centuries.",
+    "detail": "A magic square is a grid where the sum of every row, column, and diagonal is the same. The Lo Shu Square, a 3x3 grid from ancient China, is the oldest known example.",
+    "searchKeywords": "magic square Lo Shu ancient China"
+  },
+  {
+    "id": "the-kuiper-belt-is",
+    "date": "2027-08-29",
+    "category": "astronomy",
+    "text": "The Kuiper Belt is home to Pluto and other icy bodies.",
+    "detail": "Located beyond Neptune's orbit, the Kuiper Belt is a vast region filled with small icy bodies, including dwarf planets like Pluto, and is crucial to understanding the early solar system's formation.",
+    "searchKeywords": "Kuiper Belt Pluto Neptune"
   }
 ]
