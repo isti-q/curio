@@ -3598,5 +3598,485 @@
     "text": "The Kuiper Belt is home to Pluto and other icy bodies.",
     "detail": "Located beyond Neptune's orbit, the Kuiper Belt is a vast region filled with small icy bodies, including dwarf planets like Pluto, and is crucial to understanding the early solar system's formation.",
     "searchKeywords": "Kuiper Belt Pluto Neptune"
+  },
+  {
+    "id": "the-only-bird-that",
+    "date": "2027-08-30",
+    "category": "naturalScience",
+    "text": "The only bird that can fly backwards is the hummingbird.",
+    "detail": "Hummingbirds are unique among birds due to their ability to hover in place and fly in all directions, including backwards. This is possible because of their unique ball-and-socket joint at the shoulder allowing the wings to rotate 180 degrees in all directions.",
+    "searchKeywords": "hummingbird flight backwards bird"
+  },
+  {
+    "id": "alexander-the-great-was",
+    "date": "2027-08-31",
+    "category": "famousLives",
+    "text": "Alexander the Great was once outsmarted by an adversary using a simple rope trick.",
+    "detail": "During the Siege of Tyre, the island city was protected by high walls, and Alexander's engineers crafted a causeway to reach them. The Tyrians, however, had a countermeasure: they lowered a massive chain or rope into the water, which they used to pull logs that destroyed the causeway.",
+    "searchKeywords": "Alexander the Great Tyre siege rope trick"
+  },
+  {
+    "id": "the-word-robot-first",
+    "date": "2027-09-01",
+    "category": "literature",
+    "text": "The word 'robot' first appeared in a play written by a Czech writer.",
+    "detail": "The term 'robot' was introduced by Karel Čapek in his 1920 play 'R.U.R.' or 'Rossum's Universal Robots'. Derived from the Czech word 'robota' meaning 'forced labor', it depicted artificial people created to serve humans.",
+    "searchKeywords": "robot origin Karel Capek play"
+  },
+  {
+    "id": "hot-water-can-freeze",
+    "date": "2027-09-02",
+    "category": "physics",
+    "text": "Hot water can freeze faster than cold water under certain conditions, known as the Mpemba effect.",
+    "detail": "The Mpemba effect, named after Tanzanian student Erasto Mpemba, describes the counterintuitive phenomenon where, under specific conditions, hot water can freeze more quickly than cold water. The exact cause is still debated, involving factors like evaporation and convection currents.",
+    "searchKeywords": "Mpemba effect hot water freeze physics"
+  },
+  {
+    "id": "zero-was-independently-invented",
+    "date": "2027-09-03",
+    "category": "math",
+    "text": "Zero was independently invented by two ancient civilizations.",
+    "detail": "Both the ancient Mayans and Indians developed the concept of zero independently. In India, it was crucial for the development of a place-value numeral system, while the Mayans used it in their complex calendar systems.",
+    "searchKeywords": "zero invention Mayans India history"
+  },
+  {
+    "id": "there-are-more-trees-2",
+    "date": "2027-09-04",
+    "category": "astronomy",
+    "text": "There are more trees on Earth than stars in the Milky Way.",
+    "detail": "Estimates suggest that the Earth is home to about 3 trillion trees, while the Milky Way galaxy contains approximately 100 to 400 billion stars. This surprising fact highlights the Earth's vast and rich biodiversity.",
+    "searchKeywords": "trees Earth Milky Way stars comparison"
+  },
+  {
+    "id": "the-heart-of-a-5",
+    "date": "2027-09-05",
+    "category": "naturalScience",
+    "text": "The heart of a shrimp is located in its head.",
+    "detail": "Unlike many other creatures, the shrimp's heart is located in its thorax, which is fused with its head (cephalothorax), under its carapace. This anatomical feature is common among crustaceans.",
+    "searchKeywords": "shrimp heart location anatomy"
+  },
+  {
+    "id": "isaac-newton-invented-the-4",
+    "date": "2027-09-06",
+    "category": "famousLives",
+    "text": "Isaac Newton invented the cat door.",
+    "detail": "Legend has it that Sir Isaac Newton, while working on his experiments at the University of Cambridge, cut a small hole in his door for his cat, allowing it to come and go without disturbing his work.",
+    "searchKeywords": "Isaac Newton cat door invention"
+  },
+  {
+    "id": "mary-shelley-wrote-frankenstein-2",
+    "date": "2027-09-07",
+    "category": "literature",
+    "text": "Mary Shelley wrote 'Frankenstein' when she was just 18 years old.",
+    "detail": "Mary Shelley conceived the idea for her groundbreaking novel 'Frankenstein; or, The Modern Prometheus' during a summer in 1816, known as the 'Year Without a Summer'. The story came to her in a dream, which she began to write shortly after.",
+    "searchKeywords": "Mary Shelley Frankenstein writing age"
+  },
+  {
+    "id": "a-neutron-star-is-2",
+    "date": "2027-09-08",
+    "category": "physics",
+    "text": "A neutron star is so dense that a sugar-cube-sized amount would weigh about as much as all of humanity.",
+    "detail": "When a massive star collapses, it can form a neutron star, one of the densest objects in the universe. These stars are composed almost entirely of neutrons and have densities billions of times that of Earth, making even a small amount incredibly heavy.",
+    "searchKeywords": "neutron star density weight"
+  },
+  {
+    "id": "the-number-1-can",
+    "date": "2027-09-09",
+    "category": "math",
+    "text": "The number 1 can be written as the sum of three cubes.",
+    "detail": "The problem of expressing numbers as sums of three cubes has puzzled mathematicians for decades. In 2019, researchers proved that 1 can be expressed as 5699368212219623807203^3 + (-569936821113563493509)^3 + (-472715493453327032)^3, a surprising breakthrough in number theory.",
+    "searchKeywords": "number theory sum cubes 1"
+  },
+  {
+    "id": "the-sun-s-atmosphere",
+    "date": "2027-09-10",
+    "category": "astronomy",
+    "text": "The Sun's atmosphere is hotter than its surface.",
+    "detail": "The surface of the Sun, known as the photosphere, is around 5,500 degrees Celsius. However, the corona, the outermost part of the atmosphere, reaches temperatures of over a million degrees Celsius. The reason for this temperature inversion is still a subject of active research and debate among astronomers.",
+    "searchKeywords": "Sun corona atmosphere temperature heat"
+  },
+  {
+    "id": "certain-species-of-fungi",
+    "date": "2027-09-11",
+    "category": "naturalScience",
+    "text": "Certain species of fungi create their own microclimate.",
+    "detail": "Some fungi, like puffballs, can manipulate the humidity around them by releasing spores in bursts, altering local temperatures and moisture levels. This ability helps them thrive in various environments by creating favorable conditions for spore dispersal.",
+    "searchKeywords": "fungi microclimate puffballs spore humidity"
+  },
+  {
+    "id": "albert-einstein-s-eyes-2",
+    "date": "2027-09-12",
+    "category": "famousLives",
+    "text": "Albert Einstein's eyes are preserved in a safety deposit box.",
+    "detail": "After Einstein's death in 1955, his brain was famously preserved for study, but less known is that his eyes were also removed and given to his eye doctor, Henry Abrams. They are reportedly kept in a safe deposit box in New York City.",
+    "searchKeywords": "Albert Einstein eyes preservation history"
+  },
+  {
+    "id": "the-first-novel-ever-3",
+    "date": "2027-09-13",
+    "category": "literature",
+    "text": "The first novel ever written is considered to be 'The Tale of Genji'.",
+    "detail": "Written by Murasaki Shikibu in the 11th century, 'The Tale of Genji' is often cited as the world's first novel. This Japanese literary work provides a rich depiction of court life and is renowned for its character development and narrative style.",
+    "searchKeywords": "Tale of Genji first novel Murasaki Shikibu"
+  },
+  {
+    "id": "an-electron-s-mass",
+    "date": "2027-09-14",
+    "category": "physics",
+    "text": "An electron's mass increases with its speed due to relativistic effects.",
+    "detail": "According to Einstein's theory of relativity, as an electron moves closer to the speed of light, its mass effectively increases. This is because its kinetic energy contributes to its total mass-energy, a concept that challenges our classical understanding of mass.",
+    "searchKeywords": "electron mass speed relativity physics"
+  },
+  {
+    "id": "there-exists-a-magic",
+    "date": "2027-09-15",
+    "category": "math",
+    "text": "There exists a magic square in which every row, column, and diagonal adds up to 34.",
+    "detail": "A 4x4 magic square, known since ancient times, can be filled with numbers 1 to 16 such that every row, column, and diagonal sum to 34. These squares are prized in recreational math for their symmetrical properties and historical significance.",
+    "searchKeywords": "magic square 4x4 math sum"
+  },
+  {
+    "id": "the-bo-tes-void-3",
+    "date": "2027-09-16",
+    "category": "astronomy",
+    "text": "The Boötes Void is an enormous empty region in space.",
+    "detail": "Spanning over 330 million light-years across, the Boötes Void is one of the largest-known voids in the universe. Despite its size, it contains very few galaxies, presenting a puzzling challenge for astronomers studying the large-scale structure of the cosmos.",
+    "searchKeywords": "Boötes Void space empty region"
+  },
+  {
+    "id": "pangolins-are-the-only",
+    "date": "2027-09-17",
+    "category": "naturalScience",
+    "text": "Pangolins are the only mammals with scales.",
+    "detail": "Covered in tough, overlapping scales made of keratin, pangolins are unique among mammals. These scales protect them from predators, and when threatened, they curl into a ball, using their armored exterior as a defensive mechanism.",
+    "searchKeywords": "pangolins mammals scales keratin"
+  },
+  {
+    "id": "michelangelo-s-david-was-2",
+    "date": "2027-09-18",
+    "category": "famousLives",
+    "text": "Michelangelo's 'David' was carved from a block of marble that had been abandoned for decades.",
+    "detail": "Before Michelangelo's masterpiece 'David' was created, the marble block was deemed too flawed for use and left untouched for over 25 years. Michelangelo saw its potential, and in 1501, he began sculpting the iconic statue that would become a symbol of Renaissance art.",
+    "searchKeywords": "Michelangelo David marble block sculpture"
+  },
+  {
+    "id": "j-r-r-tolkien-6",
+    "date": "2027-09-19",
+    "category": "literature",
+    "text": "J.R.R. Tolkien invented over a dozen languages for Middle-earth.",
+    "detail": "Tolkien was a philologist and spent a significant part of his life constructing languages such as Quenya and Sindarin. These languages were the foundation for the cultures and histories of the races in his Middle-earth legendarium.",
+    "searchKeywords": "Tolkien languages Middle-earth Quenya Sindarin"
+  },
+  {
+    "id": "the-universe-has-a",
+    "date": "2027-09-20",
+    "category": "physics",
+    "text": "The universe has a speed limit, and it's the speed of light.",
+    "detail": "Nothing in the universe can travel faster than light in a vacuum, which is approximately 299,792,458 meters per second. This limit stems from the principles of Einstein's theory of relativity, which fundamentally links the concepts of space and time.",
+    "searchKeywords": "speed of light universe limit Einstein"
+  },
+  {
+    "id": "a-single-grain-of",
+    "date": "2027-09-21",
+    "category": "math",
+    "text": "A single grain of sand contains more atoms than there are grains of sand on Earth.",
+    "detail": "Estimates suggest there are roughly 7.5 x 10^18 grains of sand on Earth. However, each grain contains about 50 quintillion atoms, which far exceeds the number of grains of sand, showcasing the vastness of the atomic scale.",
+    "searchKeywords": "atoms grain sand Earth number"
+  },
+  {
+    "id": "a-day-on-venus-3",
+    "date": "2027-09-22",
+    "category": "astronomy",
+    "text": "A day on Venus is longer than a year on Venus.",
+    "detail": "Venus rotates on its axis very slowly, taking about 243 Earth days to complete one rotation. Conversely, it takes only about 225 Earth days for Venus to orbit the Sun, making a Venusian day longer than its year.",
+    "searchKeywords": "Venus day year rotation orbit"
+  },
+  {
+    "id": "the-mantis-shrimp-has-3",
+    "date": "2027-09-23",
+    "category": "naturalScience",
+    "text": "The mantis shrimp has the most complex visual system in the animal kingdom.",
+    "detail": "Mantis shrimp can see polarized light and have 16 types of photoreceptors compared to humans' three. This allows them to detect a range of colors and light properties beyond human capability.",
+    "searchKeywords": "mantis shrimp vision photoreceptors"
+  },
+  {
+    "id": "abraham-lincoln-is-enshrined",
+    "date": "2027-09-24",
+    "category": "famousLives",
+    "text": "Abraham Lincoln is enshrined in the Wrestling Hall of Fame.",
+    "detail": "Known for his tall and lanky stature, Lincoln was an accomplished wrestler in his youth. He reportedly had only one loss in over 300 matches, showcasing his prowess in the sport before his political career.",
+    "searchKeywords": "Abraham Lincoln wrestling hall of fame"
+  },
+  {
+    "id": "jane-austen-published-all-2",
+    "date": "2027-09-25",
+    "category": "literature",
+    "text": "Jane Austen published all her novels anonymously.",
+    "detail": "During her lifetime, Austen's works were only credited to 'A Lady'. It wasn't until after her death that her name was associated with her novels, which are now classics of English literature.",
+    "searchKeywords": "Jane Austen anonymous publication novels"
+  },
+  {
+    "id": "a-teaspoon-of-neutron-5",
+    "date": "2027-09-26",
+    "category": "physics",
+    "text": "A teaspoon of neutron star matter would weigh about six billion tons.",
+    "detail": "Neutron stars are incredibly dense, so much so that a cubic centimeter of its material can weigh the equivalent of a mountain. This density results from protons and electrons combining under extreme pressure to form neutrons.",
+    "searchKeywords": "neutron star density weight matter"
+  },
+  {
+    "id": "infinity-has-different-sizes",
+    "date": "2027-09-27",
+    "category": "math",
+    "text": "Infinity has different sizes, and some infinities are bigger than others.",
+    "detail": "In mathematics, there are countable and uncountable infinities. For example, the set of all integers is countably infinite, while the set of real numbers is uncountably infinite, making it a 'larger' infinity.",
+    "searchKeywords": "infinity sizes countable uncountable math"
+  },
+  {
+    "id": "there-are-more-stars",
+    "date": "2027-09-28",
+    "category": "astronomy",
+    "text": "There are more stars in the universe than grains of sand on all the Earth's beaches.",
+    "detail": "Astronomers estimate that there are about 100 billion galaxies, each containing hundreds of billions of stars. This astronomical number far surpasses the estimated 7.5 x 10^18 grains of sand on Earth.",
+    "searchKeywords": "stars universe grains sand comparison"
+  },
+  {
+    "id": "the-echolocation-clicks-of",
+    "date": "2027-09-29",
+    "category": "naturalScience",
+    "text": "The echolocation clicks of sperm whales are the loudest sounds produced by any animal.",
+    "detail": "Sperm whales can produce clicks reaching up to 230 decibels, which are used for navigation and hunting in the deep ocean. These powerful sounds can travel long distances, enabling communication over vast expanses of water.",
+    "searchKeywords": "sperm whale echolocation sound loud"
+  },
+  {
+    "id": "bette-nesmith-graham-invented",
+    "date": "2027-09-30",
+    "category": "famousLives",
+    "text": "Bette Nesmith Graham invented liquid paper while working as a secretary.",
+    "detail": "Frustrated by typing errors, Bette Nesmith Graham, who later became the mother of Michael Nesmith of The Monkees, created a liquid correction fluid in the 1950s. Her invention became widely popular, leading to the establishment of a successful business.",
+    "searchKeywords": "Bette Nesmith Graham liquid paper inventor"
+  },
+  {
+    "id": "the-original-manuscript-of-4",
+    "date": "2027-10-01",
+    "category": "literature",
+    "text": "The original manuscript of 'Alice's Adventures in Wonderland' was called 'Alice's Adventures Under Ground.'",
+    "detail": "Lewis Carroll initially titled his famous work 'Alice's Adventures Under Ground,' and it was intended as a private gift for Alice Liddell. The story later expanded and was published as the beloved 'Alice's Adventures in Wonderland.'",
+    "searchKeywords": "Alice Adventures Under Ground original title"
+  },
+  {
+    "id": "a-teaspoon-of-matter",
+    "date": "2027-10-02",
+    "category": "physics",
+    "text": "A teaspoon of matter from a neutron star would weigh about six billion tons.",
+    "detail": "Neutron stars are incredibly dense remnants of supernova explosions. Composed mostly of neutrons, a small volume of this matter has an enormous mass due to the compact arrangement of particles under extreme gravitational pressure.",
+    "searchKeywords": "neutron star density weight matter"
+  },
+  {
+    "id": "the-number-1729-is-3",
+    "date": "2027-10-03",
+    "category": "math",
+    "text": "The number 1729 is known as the Hardy-Ramanujan number.",
+    "detail": "When mathematician G.H. Hardy visited Srinivasa Ramanujan in the hospital, he mentioned taking a taxi numbered 1729, which he found uninteresting. Ramanujan pointed out that it is the smallest number expressible as the sum of two cubes in two different ways.",
+    "searchKeywords": "Hardy Ramanujan number 1729 taxi"
+  },
+  {
+    "id": "the-great-attractor-is",
+    "date": "2027-10-04",
+    "category": "astronomy",
+    "text": "The Great Attractor is a gravitational anomaly pulling galaxies, including the Milky Way, towards it.",
+    "detail": "Located about 150 million light-years away, the Great Attractor is a region in space that affects the motion of galaxies over a vast area. Its mysterious gravitational pull is due to large-scale structures, although much of it remains obscured by the Milky Way.",
+    "searchKeywords": "Great Attractor gravity galaxies pull"
+  },
+  {
+    "id": "jellyfish-have-been-on",
+    "date": "2027-10-05",
+    "category": "naturalScience",
+    "text": "Jellyfish have been on Earth for over 500 million years, predating even the dinosaurs.",
+    "detail": "Fossil evidence suggests that jellyfish are one of the oldest multicellular organisms, having existed long before land animals appeared. Their simple anatomy has allowed them to survive mass extinctions and environmental changes over millennia.",
+    "searchKeywords": "jellyfish ancient ocean survival"
+  },
+  {
+    "id": "thomas-edison-once-electrocuted",
+    "date": "2027-10-06",
+    "category": "famousLives",
+    "text": "Thomas Edison once electrocuted an elephant in a public demonstration.",
+    "detail": "In 1903, during the War of the Currents, Thomas Edison staged a public electrocution of an elephant named Topsy to demonstrate the dangers of alternating current, which was being promoted by his rival, George Westinghouse.",
+    "searchKeywords": "Thomas Edison elephant electrocution demonstration"
+  },
+  {
+    "id": "fahrenheit-451-was-originally",
+    "date": "2027-10-07",
+    "category": "literature",
+    "text": "Fahrenheit 451 was originally titled 'The Fireman.'",
+    "detail": "Ray Bradbury's novel about a dystopian future where books are banned and 'firemen' burn any that are found was initially penned as a short story titled 'The Fireman' before being expanded into the full-length 'Fahrenheit 451.'",
+    "searchKeywords": "Fahrenheit 451 original title Fireman"
+  },
+  {
+    "id": "the-casimir-effect-demonstrates-5",
+    "date": "2027-10-08",
+    "category": "physics",
+    "text": "The Casimir Effect demonstrates that quantum forces can cause attraction between surfaces.",
+    "detail": "The Casimir Effect occurs when two uncharged metallic plates are placed close together in a vacuum, resulting in a measurable force due to quantum fluctuations of the vacuum energy around them. This phenomenon has implications in nanotechnology and quantum theory.",
+    "searchKeywords": "Casimir Effect quantum vacuum force"
+  },
+  {
+    "id": "the-number-23-is",
+    "date": "2027-10-09",
+    "category": "math",
+    "text": "The number 23 is the first prime that consists of consecutive digits 2 and 3.",
+    "detail": "This unique characteristic makes 23 not only a prime but also part of numerical sequences and patterns that intrigue mathematicians. Its perceived specialness extends into popular culture, often associated with interesting coincidences and phenomena.",
+    "searchKeywords": "number 23 prime consecutive digits"
+  },
+  {
+    "id": "the-sun-s-core-3",
+    "date": "2027-10-10",
+    "category": "astronomy",
+    "text": "The Sun's core produces energy equivalent to the explosion of about 100 billion tons of dynamite every second.",
+    "detail": "This immense energy production is due to nuclear fusion, where hydrogen atoms are fused into helium under extreme temperatures and pressures. Despite this, the energy takes about 100,000 years to reach the Sun's surface due to its dense core.",
+    "searchKeywords": "Sun core energy nuclear fusion"
+  },
+  {
+    "id": "a-flea-can-jump",
+    "date": "2027-10-11",
+    "category": "naturalScience",
+    "text": "A flea can jump distances up to 200 times its body length.",
+    "detail": "This remarkable feat is due to the flea's powerful hind legs, which store energy in a protein called resilin. This energy release propels the flea forward at incredible speeds, making them one of the most proficient jumpers in the animal kingdom.",
+    "searchKeywords": "flea jump distance resilin protein"
+  },
+  {
+    "id": "beethoven-composed-his-final",
+    "date": "2027-10-12",
+    "category": "famousLives",
+    "text": "Beethoven composed his final symphony, the Ninth Symphony, while almost completely deaf.",
+    "detail": "Despite his hearing loss, Beethoven's Ninth Symphony is renowned for its innovative structure and incorporation of choral elements. The symphony’s final movement, famously known as 'Ode to Joy,' has become a symbol of unity and brotherhood worldwide.",
+    "searchKeywords": "Beethoven Ninth Symphony deaf composition"
+  },
+  {
+    "id": "the-entire-novel-gadsby-2",
+    "date": "2027-10-13",
+    "category": "literature",
+    "text": "The entire novel 'Gadsby' by Ernest Vincent Wright was written without using the letter 'e'.",
+    "detail": "'Gadsby' is a remarkable example of constrained writing, known as a lipogram. The novel is 50,000 words long and challenges the author to develop the narrative and characters without the most common letter in the English language.",
+    "searchKeywords": "Gadsby novel lipogram Ernest Wright"
+  },
+  {
+    "id": "the-phenomenon-of-quantum-3",
+    "date": "2027-10-14",
+    "category": "physics",
+    "text": "The phenomenon of quantum tunneling allows particles to pass through barriers they technically shouldn't be able to.",
+    "detail": "Quantum tunneling defies classical physics, as particles can cross energy barriers without the energy needed to overcome them. This phenomenon is fundamental in nuclear fusion, semiconductors, and even the fusion process in stars.",
+    "searchKeywords": "quantum tunneling particles barriers"
+  },
+  {
+    "id": "the-number-zero-was-5",
+    "date": "2027-10-15",
+    "category": "math",
+    "text": "The number zero was independently invented in both India and the Mayan civilization.",
+    "detail": "While the concept of zero as a placeholder was present in ancient Sumerian and Babylonian cultures, Indian mathematicians developed the use of zero as a number around the 5th century. The Mayans also developed the concept of zero independently around the same time, using it in their calendar systems.",
+    "searchKeywords": "zero number history invention"
+  },
+  {
+    "id": "the-largest-volcano-in-4",
+    "date": "2027-10-16",
+    "category": "astronomy",
+    "text": "The largest volcano in the solar system, Olympus Mons on Mars, stands about 13.6 miles high.",
+    "detail": "Olympus Mons is roughly 2.5 times the height of Mount Everest and covers an area approximately the size of the state of Arizona. Its size is a result of Mars' lower surface gravity, which allows mountains to grow taller than on Earth.",
+    "searchKeywords": "Olympus Mons Mars volcano height"
+  },
+  {
+    "id": "a-single-teaspoon-of-2",
+    "date": "2027-10-17",
+    "category": "naturalScience",
+    "text": "A single teaspoon of soil can contain more microorganisms than there are people on Earth.",
+    "detail": "Soil is a complex ecosystem rich with bacteria, fungi, algae, and other microorganisms. These tiny organisms play critical roles in nutrient cycling, decomposition, and supporting plant life, making them fundamental to ecological balance.",
+    "searchKeywords": "soil microorganisms number ecosystem"
+  },
+  {
+    "id": "mozart-composed-over-600-2",
+    "date": "2027-10-18",
+    "category": "famousLives",
+    "text": "Mozart composed over 600 works, including symphonies and operas, in his short 35-year lifespan.",
+    "detail": "Wolfgang Amadeus Mozart, a prolific and influential composer of the classical era, began composing music at the age of five. His vast body of work includes masterpieces such as 'The Magic Flute' and 'The Marriage of Figaro,' which continue to be celebrated worldwide.",
+    "searchKeywords": "Mozart compositions prolific classical"
+  },
+  {
+    "id": "shakespeare-s-globe-theatre",
+    "date": "2027-10-19",
+    "category": "literature",
+    "text": "Shakespeare's Globe Theatre once burned down during a performance when a cannon misfired.",
+    "detail": "The original Globe Theatre in London caught fire and was destroyed in 1613 during a performance of Henry VIII, when a theatrical cannon shot ignited the thatched roof. No one was hurt, but the theater had to be rebuilt.",
+    "searchKeywords": "Shakespeare Globe Theatre fire 1613"
+  },
+  {
+    "id": "the-casimir-effect-demonstrates-6",
+    "date": "2027-10-20",
+    "category": "physics",
+    "text": "The Casimir effect demonstrates that seemingly empty space can exhibit physical force.",
+    "detail": "The Casimir effect is a quantum phenomena where two uncharged, parallel plates placed very close in a vacuum experience an attractive force due to virtual particles. This shows that even a vacuum is not truly empty but filled with energy fluctuations.",
+    "searchKeywords": "Casimir effect quantum vacuum force"
+  },
+  {
+    "id": "a-perfect-number-is",
+    "date": "2027-10-21",
+    "category": "math",
+    "text": "A perfect number is one that is the sum of its proper divisors excluding itself.",
+    "detail": "The smallest perfect number is 6, which is divisible by 1, 2, and 3, and these add up to 6. Perfect numbers have been studied since ancient times and are related to Mersenne primes.",
+    "searchKeywords": "perfect number math divisors"
+  },
+  {
+    "id": "the-surface-of-venus",
+    "date": "2027-10-22",
+    "category": "astronomy",
+    "text": "The surface of Venus is hotter than Mercury, even though it's further from the Sun.",
+    "detail": "Despite being the second planet from the Sun, Venus has a dense atmosphere of carbon dioxide and clouds of sulfuric acid that trap heat, resulting in a surface temperature of about 475°C, hotter than Mercury's maximum of 430°C.",
+    "searchKeywords": "Venus surface temperature atmosphere"
+  },
+  {
+    "id": "the-mimic-octopus-can-3",
+    "date": "2027-10-23",
+    "category": "naturalScience",
+    "text": "The mimic octopus can impersonate other marine animals as a defense mechanism.",
+    "detail": "Discovered in 1998, the mimic octopus can change its shape, color, and behavior to resemble poisonous animals like lionfish, flatfish, and sea snakes, thus avoiding predators by pretending to be more dangerous creatures.",
+    "searchKeywords": "mimic octopus camouflage marine"
+  },
+  {
+    "id": "alexander-the-great-reportedly",
+    "date": "2027-10-24",
+    "category": "famousLives",
+    "text": "Alexander the Great reportedly solved the Gordian Knot by cutting it with his sword.",
+    "detail": "In Phrygia, an ancient prophecy stated that whoever untangled the complex Gordian Knot would rule all of Asia. Rather than unravel it, Alexander sliced through it with his sword, demonstrating a bold approach to problem-solving that became legendary.",
+    "searchKeywords": "Alexander the Great Gordian Knot"
+  },
+  {
+    "id": "the-phrase-big-brother",
+    "date": "2027-10-25",
+    "category": "literature",
+    "text": "The phrase 'Big Brother is watching you' originates from George Orwell's novel 1984.",
+    "detail": "George Orwell's dystopian novel, published in 1949, depicted a totalitarian state under constant surveillance. The slogan 'Big Brother is watching you' symbolizes the omnipresent government control in the fictional society of Oceania.",
+    "searchKeywords": "George Orwell 1984 Big Brother"
+  },
+  {
+    "id": "superfluid-helium-can-climb-2",
+    "date": "2027-10-26",
+    "category": "physics",
+    "text": "Superfluid helium can climb walls and leak through seemingly solid containers.",
+    "detail": "Superfluidity is a phase of matter where helium loses all viscosity and can flow without friction. At temperatures near absolute zero, superfluid helium exhibits bizarre behaviors like creeping up container walls and escaping through microscopic openings.",
+    "searchKeywords": "superfluid helium wall climb"
+  },
+  {
+    "id": "the-monty-hall-problem",
+    "date": "2027-10-27",
+    "category": "math",
+    "text": "The Monty Hall problem shows that switching your choice increases the probability of winning.",
+    "detail": "In this probability puzzle based on a game show, contestants improve their odds from 1/3 to 2/3 by switching their initial choice after a non-winning option is revealed. It defies intuition but demonstrates conditional probability.",
+    "searchKeywords": "Monty Hall problem probability"
+  },
+  {
+    "id": "neutron-stars-can-rotate",
+    "date": "2027-10-28",
+    "category": "astronomy",
+    "text": "Neutron stars can rotate up to 700 times per second.",
+    "detail": "These incredibly dense remnants of supernova explosions spin at astonishing speeds due to the conservation of angular momentum. Known as pulsars, they emit beams of radiation detectable from Earth as regular pulses.",
+    "searchKeywords": "neutron stars rotation speed"
   }
 ]
